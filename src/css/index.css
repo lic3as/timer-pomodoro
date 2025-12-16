@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+
+
+body h3{
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+body h1{
+    font-size: 5rem;
+    text-align: center;
+    margin-block: -1rem;
+}
+
+.break-session{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 6rem;
+    margin-top: 2rem;
+}
+
+.break-buttons{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.control-buttons{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+button{
+    border: none;
+    background-color: #ffffff;
+}
+
+img{
+    width: 32px;
+    height: 32px;
+}
+
+.time-panel{
+    padding: 1.5rem;
+    border: 2px solid black;
+}
